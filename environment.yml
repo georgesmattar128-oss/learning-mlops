@@ -1,0 +1,14 @@
+name: mlops
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - ipykernel
+  - pandas
+  - pyarrow
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - xgboost
